@@ -10,7 +10,7 @@ class TestCalculator(unittest.TestCase):
     def test_multiply(self):
         self.assertEqual(multiply(4, 3), 12)
 
-
+    
 
 if __name__ == "__main__":
     unittest.main()
